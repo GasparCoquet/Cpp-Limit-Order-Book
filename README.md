@@ -1,10 +1,10 @@
-# High-Performance Limit Order Book (C++)
+# Limit Order Book and Matching Engine (C++17)
 
 [![CI](https://github.com/GasparCoquet/Cpp-Limit-Order-Book/actions/workflows/ci.yml/badge.svg)](https://github.com/GasparCoquet/Cpp-Limit-Order-Book/actions/workflows/ci.yml)
 ![C++](https://img.shields.io/badge/language-C%2B%2B17-blue.svg)
 
-A low-latency Limit Order Book (LOB) matching engine simulation implemented in **Modern C++ (C++17)**.
-This project focuses on microstructure mechanics, efficient memory management, and algorithmic complexity optimization for HFT scenarios.
+A Limit Order Book (LOB) and matching engine simulation written in **Modern C++ (C++17)**.
+This project focuses on price-time priority and on the cost of each order operation.
 
 ## Key Features
 

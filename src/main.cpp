@@ -27,7 +27,7 @@ void printTrades(const std::vector<Trade>& trades) {
 }
 
 int main() {
-    std::cout << "=== High-Performance Limit Order Book Demo ===\n\n";
+    std::cout << "=== Limit Order Book Demo ===\n\n";
     
     OrderBook book;
     
